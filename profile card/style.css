@@ -1,0 +1,38 @@
+/* style.css */
+
+body {
+    background: #f8f9fa;
+    font-family: Arial, sans-serif;
+}
+
+.profile-card {
+    border: none;
+    border-radius: 20px;
+    overflow: hidden;
+    transition: 0.3s;
+}
+
+.profile-card:hover {
+    transform: translateY(-8px);
+}
+
+.profile-img {
+    height: 280px;
+    object-fit: cover;
+}
+
+.card-title {
+    font-weight: bold;
+    color: #222;
+}
+
+.card-text {
+    color: #555;
+    font-size: 15px;
+    margin-bottom: 20px;
+}
+
+.btn {
+    border-radius: 30px;
+    padding: 8px 20px;
+}

@@ -1,0 +1,35 @@
+/* style.css */
+
+body {
+  font-family: Arial, sans-serif;
+}
+
+.hero-section {
+  min-height: 70vh;
+  background: linear-gradient(to right, #f8f9fa, #e9ecef);
+}
+
+.product-card {
+  border: none;
+  border-radius: 18px;
+  overflow: hidden;
+  transition: 0.3s;
+}
+
+.product-card:hover {
+  transform: translateY(-8px);
+}
+
+.product-img {
+  height: 250px;
+  object-fit: cover;
+}
+
+.btn {
+  border-radius: 30px;
+  font-weight: 600;
+}
+
+footer {
+  margin-top: 20px;
+}
